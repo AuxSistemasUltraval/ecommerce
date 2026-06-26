@@ -1,0 +1,317 @@
+/* ============================================
+   ESTILO CLÁSICO PARA TIENDA DE BUÑUELOS
+   Colores: Tonos tierra, mostaza, crema, café
+   ============================================ */
+
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Montserrat:wght@300;400;500;600&display=swap');
+
+:root {
+    --color-crema: #FDF8F0;
+    --color-dorado: #D4A373;
+    --color-miel: #E9B35F;
+    --color-cafe: #5E3A1C;
+    --color-cafe-claro: #8B5A2B;
+    --color-vino: #8B2C2C;
+    --color-texto: #4A3728;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    background-color: var(--color-crema);
+    color: var(--color-texto);
+    line-height: 1.6;
+}
+
+/* Tipografías clásicas */
+h1, h2, h3, h4, h5, h6 {
+    font-family: 'Playfair Display', serif;
+    font-weight: 600;
+    letter-spacing: -0.5px;
+}
+
+/* Navegación clásica */
+.navbar {
+    background: linear-gradient(135deg, var(--color-cafe) 0%, var(--color-vino) 100%);
+    border-bottom: 3px solid var(--color-dorado);
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+.navbar-brand {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.8rem;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.navbar-brand:hover {
+    transform: scale(1.05);
+    transition: transform 0.3s ease;
+}
+
+.nav-link {
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    font-size: 0.9rem;
+    transition: color 0.3s ease;
+}
+
+.nav-link:hover {
+    color: var(--color-dorado) !important;
+}
+
+/* Hero Section estilo clásico */
+.hero-section {
+    background: linear-gradient(135deg, rgba(94,58,28,0.85) 0%, rgba(139,44,44,0.85) 100%), 
+                url('https://images.unsplash.com/photo-1626808642875-0aa545482dfb?w=1920');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    border-radius: 0;
+    padding: 100px 0;
+    margin-bottom: 50px;
+    position: relative;
+}
+
+.hero-section h1 {
+    font-size: 3.5rem;
+    text-shadow: 3px 3px 6px rgba(0,0,0,0.3);
+    animation: fadeInUp 1s ease;
+}
+
+.hero-section p {
+    font-size: 1.3rem;
+    font-style: italic;
+    animation: fadeInUp 1.2s ease;
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Tarjetas de producto estilo vintage */
+.card {
+    background: white;
+    border: none;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+    transition: all 0.3s ease;
+    overflow: hidden;
+    position: relative;
+}
+
+.card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 5px;
+    background: linear-gradient(90deg, var(--color-dorado), var(--color-miel));
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 35px rgba(0,0,0,0.15);
+}
+
+.card-title {
+    color: var(--color-cafe);
+    font-size: 1.3rem;
+    margin-bottom: 15px;
+}
+
+.card-text {
+    font-size: 0.9rem;
+    color: #666;
+    line-height: 1.5;
+}
+
+.precio {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: var(--color-vino);
+    margin: 15px 0;
+}
+
+.precio small {
+    font-size: 0.9rem;
+    font-weight: normal;
+}
+
+/* Botones estilo clásico */
+.btn-classic {
+    background: linear-gradient(135deg, var(--color-cafe) 0%, var(--color-vino) 100%);
+    color: white;
+    border: none;
+    padding: 12px 30px;
+    border-radius: 50px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    transition: all 0.3s ease;
+    text-transform: uppercase;
+    font-size: 0.9rem;
+}
+
+.btn-classic:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(139,44,44,0.3);
+    color: white;
+}
+
+.btn-outline-classic {
+    background: transparent;
+    border: 2px solid var(--color-cafe);
+    color: var(--color-cafe);
+    padding: 10px 25px;
+    border-radius: 50px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.btn-outline-classic:hover {
+    background: var(--color-cafe);
+    color: white;
+    transform: translateY(-2px);
+}
+
+/* Sección de características */
+.features-section {
+    background: white;
+    padding: 60px 0;
+    margin: 50px 0;
+    border-top: 1px solid #e0d5c5;
+    border-bottom: 1px solid #e0d5c5;
+}
+
+.feature-item {
+    text-align: center;
+    padding: 20px;
+}
+
+.feature-icon {
+    font-size: 3rem;
+    margin-bottom: 20px;
+}
+
+.feature-item h4 {
+    color: var(--color-cafe);
+    margin-bottom: 10px;
+}
+
+/* Tabla de carrito estilo vintage */
+.table-classic {
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+}
+
+.table-classic thead {
+    background: linear-gradient(135deg, var(--color-cafe) 0%, var(--color-vino) 100%);
+    color: white;
+}
+
+.table-classic th {
+    padding: 15px;
+    font-weight: 600;
+    border: none;
+}
+
+.table-classic td {
+    padding: 15px;
+    vertical-align: middle;
+    border-bottom: 1px solid #f0e6da;
+}
+
+/* Footer clásico */
+footer {
+    background: linear-gradient(135deg, var(--color-cafe) 0%, var(--color-vino) 100%);
+    color: var(--color-crema);
+    padding: 50px 0 20px 0;
+    margin-top: 60px;
+}
+
+footer h5 {
+    color: var(--color-dorado);
+    margin-bottom: 20px;
+}
+
+.social-icons a {
+    color: white;
+    font-size: 1.5rem;
+    margin: 0 10px;
+    transition: color 0.3s ease;
+}
+
+.social-icons a:hover {
+    color: var(--color-dorado);
+}
+
+/* Formularios estilo clásico */
+.form-control {
+    border: 2px solid #e0d5c5;
+    border-radius: 10px;
+    padding: 12px;
+    transition: all 0.3s ease;
+}
+
+.form-control:focus {
+    border-color: var(--color-dorado);
+    box-shadow: 0 0 0 0.2rem rgba(212,163,115,0.25);
+}
+
+/* Badges y etiquetas */
+.badge-classic {
+    background: var(--color-dorado);
+    color: var(--color-cafe);
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-weight: 600;
+}
+
+/* Animaciones */
+@keyframes pulse {
+    0% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.05);
+    }
+    100% {
+        transform: scale(1);
+    }
+}
+
+.btn-agregar {
+    animation: pulse 2s infinite;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .hero-section h1 {
+        font-size: 2rem;
+    }
+    
+    .hero-section p {
+        font-size: 1rem;
+    }
+    
+    .navbar-brand {
+        font-size: 1.3rem;
+    }
+}

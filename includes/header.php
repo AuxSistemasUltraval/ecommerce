@@ -29,27 +29,27 @@ if (session_status() === PHP_SESSION_NONE) {
             </button>
             <div class="collapse navbar-collapse" id="navbarNav">
                 <ul class="navbar-nav mx-auto">
-                    <li class="nav-item">
-                        <a class="nav-link" href="index.php">
-                            <i class="fas fa-home"></i> Inicio
-                        </a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="productos.php">
-                            <i class="fas fa-bread-slice"></i> Productos
-                        </a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="nosotros.php">
-                            <i class="fas fa-heart"></i> Nosotros
-                        </a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="contacto.php">
-                            <i class="fas fa-envelope"></i> Contacto
-                        </a>
-                    </li>
-                </ul>
+    <li class="nav-item">
+        <a class="nav-link" href="index.php">
+            <i class="fas fa-home"></i> Inicio
+        </a>
+    </li>
+    <li class="nav-item">
+        <a class="nav-link" href="productos.php">
+            <i class="fas fa-bread-slice"></i> Productos
+        </a>
+    </li>
+    <li class="nav-item">
+        <a class="nav-link" href="nosotros.php">
+            <i class="fas fa-heart"></i> Nosotros
+        </a>
+    </li>
+    <li class="nav-item">
+        <a class="nav-link" href="contacto.php">
+            <i class="fas fa-envelope"></i> Contacto
+        </a>
+    </li>
+</ul>
 
                 <?php if (isset($_SESSION['usuario_id'])): ?>
                     <li class="nav-item dropdown">
